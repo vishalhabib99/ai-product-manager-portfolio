@@ -47,7 +47,7 @@ One pattern decided most of them: **the pain was real, but a static check couldn
 
 - **The build rate was low on purpose.** 3 of 24 got built. Each shipped within days of passing, because the check had already scoped it.
 - **Distribution was still the gap.** Part 1 ended with a bet: 10 outside scan requests by 10-27. [The readout](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/experiments/2026-09-scan-by-issue.md#readout-filled-in-on-2026-10-27) was **4, a miss**, all from maintainers I'd invited. I dropped the stop rule on 10-15, before the readout, and the experiment doc says so.
-- **What worked instead:** taking the fix to the maintainer rather than waiting for them to come to the tool. That became the [fix factory](https://vishalhabib99.github.io/agentic-product-playbook/fix-factory/): merged fixes in outside repos, including at OpenAI, Apple, Microsoft, Google and Meta.
+- **What worked instead:** taking the fix to the maintainer rather than waiting for them to come to the tool. That became the [fix factory](https://vishalhabib99.github.io/ai-product-manager-playbook/fix-factory/): merged fixes in outside repos, including at OpenAI, Apple, Microsoft, Google and Meta.
 
 ## What I'd do differently
 
