@@ -1,4 +1,4 @@
-# AI PM Portfolio
+# AI Product Manager Portfolio
 
 Structured record of product work as an AI Product Manager: how problems were framed, what was decided, what shipped, and what it moved.
 

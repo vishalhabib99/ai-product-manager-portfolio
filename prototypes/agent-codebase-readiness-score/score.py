@@ -4,7 +4,7 @@ Agent Codebase Readiness Score (ACRS) — prototype scorer.
 Computes a per-module readiness score for a real target codebase using
 static-analysis + git-history proxies, matching the PRD's "per-module
 scoring, not one number" approach:
-https://github.com/vishalhabib99/ai-pm-portfolio/blob/main/prds/2026-08-agent-codebase-readiness-score.md
+https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/prds/2026-08-agent-codebase-readiness-score.md
 
 IMPORTANT SCOPE NOTE (read this before trusting the numbers):
 This prototype uses cheap, computable PROXIES for the PRD's real scoring

@@ -51,7 +51,7 @@ In three days I checked six ideas. Four never got built, one got built and then 
 
 **What I found.** 4 of 57 AI-focused PM postings mention retrieval, all of them fintech, and one only as nice-to-have.
 
-**Decision:** don't build. Instead I measured the small retrieval prototype I already had and published where it fails. On a blind, fresh ticket set, [accuracy fell from 60% to 38%](https://github.com/vishalhabib99/ai-pm-portfolio/tree/main/prototypes/ticket-triage-rag#tried-retry-retrieval-when-the-match-is-ambiguous), and an agentic retry step fixed 1 of 16. That took an afternoon and shows more about retrieval failure modes than a new build would have.
+**Decision:** don't build. Instead I measured the small retrieval prototype I already had and published where it fails. On a blind, fresh ticket set, [accuracy fell from 60% to 38%](https://github.com/vishalhabib99/ai-product-manager-portfolio/tree/main/prototypes/ticket-triage-rag#tried-retry-retrieval-when-the-match-is-ambiguous), and an agentic retry step fixed 1 of 16. That took an afternoon and shows more about retrieval failure modes than a new build would have.
 
 ## 5. Post-launch monitor → narrowed → parked
 

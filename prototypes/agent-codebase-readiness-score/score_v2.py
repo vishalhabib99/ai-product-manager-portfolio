@@ -1,6 +1,6 @@
 """
 ACRS scorer, v2 — fixes the test_refs bug found and disclosed in v1's README
-(https://github.com/vishalhabib99/ai-pm-portfolio/blob/main/prototypes/agent-codebase-readiness-score/README.md).
+(https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/prototypes/agent-codebase-readiness-score/README.md).
 
 v1 bug: grepped test files for the literal module directory name as a
 string, which fails whenever a codebase re-exports symbols through a
